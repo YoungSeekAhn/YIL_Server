@@ -1,0 +1,84 @@
+version: "3.9"
+
+services:
+  caddy:
+    image: caddy:2
+    container_name: yil_caddy
+    ports:
+      - "8080:80"                  # 필요 시 "80:80" 등으로 변경
+    volumes:
+      - ./caddy/Caddyfile:/etc/caddy/Caddyfile:ro
+            # ✅ 윈도우 절대경로를 /srv/reports 로 마운트(읽기전용)
+      - C:/Users/ganys/python_work/YIL_trading/_report_out/YIL_H_Report:/srv/reports:ro
+            # ✅ 또는 상대경로(프로젝트 내)도 가능
+      - ./shared/reports:/srv/reports:ro
+
+    depends_on:
+      backend:
+        condition: service_healthy
+      frontend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: yil_frontend
+    environment:
+      - TZ=${TZ}
+      - PORT=3000
+      - API_BASE=http://backend:8000
+      - REPORT_URL=/files/
+      - LANDING_FILE=/app/app/landing_page.html
+
+    volumes:
+      - ./frontend/app/landing_page.html:/app/app/landing_page.html:ro
+    expose:
+      - "3000"
+    healthcheck:
+      # wget/curl 없이 Python 표준 라이브러리로 /health 체크
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:3000/health').read()"]
+      interval: 5000s
+      timeout: 30s
+      retries: 20
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  backend:
+    build: ./backend
+    container_name: yil_backend
+    environment:
+      - TZ=${TZ}
+      - DATA_DIR=/srv/data
+      - REPORT_DIR=/srv/reports
+    volumes:
+      - ./shared/data:/srv/data
+      - C:/Users/ganys/python_work/YIL_trading/_report_out/YIL_H_Report:/srv/reports:ro
+      - ./shared/reports:/srv/reports
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/health').read()"]
+      interval: 5000s
+      timeout: 30s
+      retries: 20
+    restart: unless-stopped
+
+# (옵션) worker가 이 폴더에 직접 쓰도록 하려면:
+  worker:
+    build: ./worker
+    container_name: yil_worker
+    environment:
+      - TZ=${TZ}
+      - DATA_DIR=/srv/data
+      - REPORT_DIR=/srv/reports
+    volumes:
+      - ./shared/data:/srv/data
+      # ✅ worker는 쓰기가 필요하니 ro 제거
+      - "C:/Users/ganys/python_work/YIL_trading/_report_out/YIL_H_Report:/srv/reports"
+      - ./shared/logs:/srv/logs
+    command: ["/bin/sh", "-c", "crond -f -L /dev/stdout"]
+    restart: unless-stopped
+
+

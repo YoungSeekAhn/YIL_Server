@@ -1,0 +1,380 @@
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'
+Traceback (most recent call last):
+  File "/app/run.py", line 7, in <module>
+    os.makedirs(REPORT_DIR, exist_ok=True)
+  File "<frozen os>", line 225, in makedirs
+FileExistsError: [Errno 17] File exists: '/srv/reports'

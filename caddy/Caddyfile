@@ -1,0 +1,21 @@
+:80 {
+    encode zstd gzip
+
+    # ✅ 여기서 해당 폴더(/srv/reports)를 그대로 공개
+    handle_path /files/* {
+        root * /srv/reports
+        file_server browse          # ← 디렉터리 목록 노출
+        # HTML은 항상 최신본으로
+        @html {
+            path_regexp html \.html$
+        }
+        header @html Cache-Control "no-store"
+    }
+
+    # 백엔드 API
+    @api path /api/* /health /latest /history
+    reverse_proxy @api backend:8000
+
+    # 나머지(/)는 프론트엔드
+    reverse_proxy frontend:3000
+}
